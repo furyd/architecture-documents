@@ -101,15 +101,6 @@ the documents named.
   `JwtRegisteredClaimNames.Sub`, it is used instead of a project constant
   (CODE-001 section 4.6).
 
-## Example
-
-[`Example/`](Example/README.md) is a small shopping API built to these
-standards: a Product, an HTTP API Port, a DACPAC database project, and
-unit, integration and acceptance tests. Use it to see how the rules fit
-together, and to check that they can be followed as written. Where the
-sample departs from a standard, its README records the departure and the
-reason.
-
 ## Normative language
 
 Rules use **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT** and **MAY**.
